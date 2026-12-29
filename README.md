@@ -55,3 +55,10 @@ New to Active Directory? Start with the [fundamentals](active-directory/fundamen
 | CCNA, Routing & Switching | Cisco |
 | Cisco Certified Specialist, Enterprise Core (350-401 ENCOR) | Cisco |
 | Certified Network Security Specialist (CNSS) | ICSI |
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/sajidanwar699](https://linkedin.com/in/sajidanwar699)
+- **Email:** [Sajidanwar699@outlook.com](mailto:Sajidanwar699@outlook.com)
+- **GitHub:** [github.com/Sajidanwar699](https://github.com/Sajidanwar699)
+- **Location:** Dubai, United Arab Emirates
